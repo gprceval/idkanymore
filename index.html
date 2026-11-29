@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="A Place I Was Never Sure I Had — a poem about love, memory, and the quiet ache of feeling forgotten." />
+  <title>A Place I Was Never Sure I Had</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #ffffff;
+      --ink: #111111;
+      --muted: #777777;
+      --rule: #dedede;
+      --measure: 690px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .topline {
+      height: 7px;
+      background: var(--ink);
+      width: 100%;
+    }
+
+    .page {
+      width: min(100% - 48px, var(--measure));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: clamp(76px, 13vw, 142px) 0 54px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 630px;
+      margin: 0 auto;
+      font-size: clamp(2.55rem, 8vw, 4.65rem);
+      font-weight: 400;
+      letter-spacing: -0.055em;
+      line-height: 1.04;
+    }
+
+    .subtitle {
+      max-width: 390px;
+      margin: 25px auto 0;
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      line-height: 1.8;
+    }
+
+    .ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 13px;
+      margin: 0 auto 58px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .ornament::before,
+    .ornament::after {
+      content: "";
+      width: 43px;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    article {
+      padding-bottom: 88px;
+    }
+
+    .poem p {
+      margin: 0 0 29px;
+      font-size: clamp(1.08rem, 2.3vw, 1.22rem);
+      line-height: 1.95;
+      letter-spacing: 0.002em;
+    }
+
+    .poem p:last-child {
+      margin-top: 43px;
+      padding-top: 31px;
+      border-top: 1px solid var(--rule);
+      font-style: italic;
+      font-size: clamp(1.13rem, 2.5vw, 1.3rem);
+      line-height: 1.85;
+    }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 25px 0 34px;
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9px;
+      letter-spacing: 0.22em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 520px) {
+      .page { width: min(100% - 38px, var(--measure)); }
+      header { padding-top: 76px; padding-bottom: 43px; }
+      .ornament { margin-bottom: 43px; }
+      .poem p { margin-bottom: 24px; line-height: 1.85; }
+      article { padding-bottom: 62px; }
+    }
+
+    @media print {
+      .topline { height: 0; }
+      .page { width: 100%; max-width: 650px; }
+      header { padding-top: 24px; }
+      .poem p { font-size: 12pt; line-height: 1.7; }
+      footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline" aria-hidden="true"></div>
+  <main class="page">
+    <header>
+      <p class="eyebrow">A poem</p>
+      <h1>A Place I Was Never Sure I Had</h1>
+      <p class="subtitle"></p>
+    </header>
+
+    <div class="ornament" aria-hidden="true">✳</div>
+
+    <article class="poem" aria-label="Poem: A Place I Was Never Sure I Had">
+      <p>I never thought loving someone would make me question the place I hold in their heart, nor that I'd find myself searching for reassurance in things I shouldn't have to ask about. Lately, even in your arms, I've been feeling like I'm somewhere I don't belong, as though loving you has slowly become an exercise in convincing myself that I matter.</p>
+
+      <p>I learned to make excuses for the things that hurt me before you could even explain. I told myself you were tired, that life was demanding too much of you, that forgetting didn't necessarily mean you didn't care. Somewhere along the way, I became so understanding that I forgot I deserved understanding too.</p>
+
+      <p>I remember the little things, not because I intend to keep score, but because they matter to me. I watched my birthday pass with a late word from the girl I thought would remember, and I told myself it was alright. </p>
+
+      <p>Then came the mention of a date that wasn't mine, a day you somehow still knew by heart, and I couldn't help but wonder why something belonging to your past still lived so clearly in your mind. I never wanted to compete with someone who no longer shared the life we're trying to build, yet here I am, feeling like I'm fighting for a place against a memory that never seems to leave.</p>
+
+      <p>I hate that I notice when his name finds its way into conversations, when old connections remain untouched, and I hate even more that I feel guilty for hurting over something I've tried so hard to understand. I know that not every friendship after love is something sinister, but it's difficult to convince my heart of that when I keep feeling like I'm the one being forgotten.</p>
+
+      <p>Sometimes I wonder if I have ever crossed your mind the way he still seems to cross yours, if the things we share have become memories you hold as dearly as the ones you had before me. And when the night grows quiet, when exhaustion takes you and you drift beyond conscious thought, I find myself hearing a name that isn't mine, wondering if I've ever truly been enough to occupy the space I thought was meant for us.</p>
+
+      <p>I never wanted to take anyone's place. I only wanted to be loved for who I am, without having to measure myself against someone else's history. I never asked you to erase the years you spent with him, but I hoped the years you've spent with me would be enough to make me feel like I mattered, too.</p>
+
+      <p>And God, how difficult it is to admit that this hurts, when I've spent so much time trying to be the boy who understands, who doesn't make a fuss, who knows when to let things go. But even the most patient boy eventually wonders whether being easy to love has made him easier to overlook.</p>
+
+      <p>I love you, and that is perhaps the cruelest part of all this, because I don't want to lose what we have. I want to believe every apology, every promise that you'll make it up to me, every time you tell me that you love me. But words can be warm for a moment and still leave a person cold when nothing changes.</p>
+
+      <p>I don't want to keep asking whether I matter, whether you still love me, whether there's a place in your heart that belongs to me. I don't want to beg for reassurance until the very act of asking makes me feel ashamed of needing it. I don't want to become a boy who resents the girl he loves simply because he was too afraid to admit he was hurting.</p>
+
+      <p>I don't need grand gestures or promises made in the middle of an argument. I need the quiet certainty of being remembered, the comfort of being considered, the warmth of being chosen even when I'm not asking. I need to feel that when you think of love, of home, of someone worth keeping, I don't have to wonder if it's me.</p>
+
+      <p>I have tried to make room for your past without allowing it to swallow our present, but I am tired of feeling like the only one convincing myself that I am enough. I don't know what I'm supposed to do with all this love when it begins to feel like loneliness, or how to hold your hand without wondering if somewhere in your heart, you're still holding on to someone else's.</p>
+
+      <p>So if I become quiet, please don't mistake it for a lack of love. Sometimes silence is all that remains when a boy has explained his hurt so many times in his head that he no longer knows how to say it aloud. Sometimes I'm simply trying to understand how someone can love so deeply and still feel so unimportant, and sometimes I'm just hoping that, for once, I won't have to explain why I need to be loved a little more gently.</p>
+
+      <p>I never wanted to compete with the boy who came before me, nor did I want to feel as though the remnants of his place in your life were something I had to constantly make peace with. I only wanted to know that the life you're living now has a place for me that isn't uncertain or overshadowed by what came before. I wanted to feel like I belonged in your heart without having to question whether I ever did.</p>
+
+      <p>I don't want to spend the love I have for you wondering if I matter less than someone who isn't even yours anymore. I want to be loved in a way that doesn't leave me questioning my place, my worth, or whether I was ever truly chosen.</p>
+    </article>
+
+    <footer>End of poem</footer>
+  </main>
+</body>
+</html>
